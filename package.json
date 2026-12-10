@@ -1,0 +1,10 @@
+{
+  "name": "paysplit-platform",
+  "private": true,
+  "workspaces": ["apps/web"],
+  "scripts": {
+    "dev": "npm run dev --workspace @paysplit/web",
+    "build": "npm run build --workspace @paysplit/web",
+    "typecheck": "npm run typecheck --workspace @paysplit/web"
+  }
+}
